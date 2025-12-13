@@ -73,6 +73,18 @@ Soy **desarrollador web** con experiencia en **TypeScript y React**. Me gradué 
       <p>Angular Movie Browser</p>
     </td>
   </tr>
+    <tr>
+    <td>
+      <a href="https://github.com/oleojake/weather-app">
+        <img src="pipboy-cover.jpg" alt="Pipboy CSS stylesheet" style="width: 100%; max-width: 300px; height: auto;">
+      </a>
+      <p>Pipboy CSS stylesheet</p>
+    </td>
+    <td>
+    </td>
+    <td>
+    </td>
+  </tr>
 </table>
 
 
