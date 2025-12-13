@@ -75,7 +75,7 @@ Soy **desarrollador web** con experiencia en **TypeScript y React**. Me gradué 
   </tr>
     <tr>
     <td>
-      <a href="https://github.com/oleojake/weather-app">
+      <a href="https://github.com/oleojake/pipboy.css">
         <img src="pipboy-cover.jpg" alt="Pipboy CSS stylesheet" style="width: 100%; max-width: 300px; height: auto;">
       </a>
       <p>Pipboy CSS stylesheet</p>
