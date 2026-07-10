@@ -1,91 +1,95 @@
-## Hola, mi nombre es Pablo Marzal 👋 
-Soy **desarrollador web** con experiencia en **TypeScript y React**. Me gradué en **Ingeniería Multimedia** hice un **Máster en desarrollo Front-end** y complementé mi formación con un **Máster en Ecommerce y Marketing Digital** y un **Grado Superior de Desarrollo de Aplicaciones Web**. Si te interesa saber más sobre mi trayectoria, ¡sigue leyendo! 👇
+# Hi, I'm Pablo Marzal 👋
 
-[✅ Check my portfolio](https://pablomarzal.com/)
+Frontend Developer specialized in **React** and **TypeScript**, with a background in **Multimedia Engineering**, **e-commerce** and **digital marketing**.
 
-### TECNOLOGÍAS
-![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,angular,astro,tailwind,vitest,sass,figma,bootstrap,wordpress,vscode,git,github,mui,symfony&perline=8)
+I enjoy building scalable frontend applications, experimenting with software architecture and creating tools that solve real problems.
 
-🌱 He cursado un Máster sobre desarrollo FrontEnd con [🍋 LemonCode](https://lemoncode.net/) donde he mejorado mis competencias en: ***React - Angular - Vuejs - Svelte - d3js - CSS - NextJS -  Jest - GraphQL - Webpack - Vite - ES6 - Typescript - Docker - React Native***
+🌐 **Portfolio:** https://pablomarzal.com
 
-📫 Cómo contactarme, puedes hacerlo a través de [LinkedIn](https://www.linkedin.com/in/pablo-marzal/)
+💼 **LinkedIn:** https://linkedin.com/in/pablo-marzal
 
-## Proyectos Destacados
+---
 
-<table style="width: 100%; text-align: center;">
-  <tr>
-    <td>
-      <a href="https://github.com/Lemoncode/quickmock">
-        <img src="https://raw.githubusercontent.com/oleojake/oleojake/main/quickmock.png" alt="Quickmock" style="width: 100%; max-width: 300px; height: auto;">
-      </a>
-      <p>Quickmock</p>
-    </td>
-    <td>
-      <a href="https://github.com/oleojake/basic-pod-architecture-react-boiler-template">
-        <img src="https://raw.githubusercontent.com/oleojake/oleojake/main/react-pods-architecture.png" alt="React Pods Architecture" style="width: 100%; max-width: 300px; height: auto;">
-      </a>
-      <p>React Pods Architecture Template</p>
-    </td>
-    <td>
-      <a href="https://github.com/Lemoncode/mongo-modeler">
-        <img src="https://raw.githubusercontent.com/oleojake/oleojake/main/mongo-modeler.png" alt="Mongo Modeler" style="width: 100%; max-width: 300px; height: auto;">
-      </a>
-      <p>Mongo Modeler</p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/oleojake/tpv-react">
-        <img src="https://raw.githubusercontent.com/oleojake/oleojake/main/react-pos.png" alt="React POS (Point Of Sale)" style="width: 100%; max-width: 300px; height: auto;">
-      </a>
-      <p>React POS (Point Of Sale)</p>
-    </td>
-    <td>
-      <a href="https://github.com/oleojake/github-member-id">
-        <img src="https://raw.githubusercontent.com/oleojake/oleojake/main/findmygithubid.png" alt="FindMyGitHubId" style="width: 100%; max-width: 300px; height: auto;">
-      </a>
-      <p>Find My GitHub Id</p>
-    </td>
-    <td>
-      <a href="https://github.com/oleojake/Classic-Pokedex">
-        <img src="https://raw.githubusercontent.com/oleojake/oleojake/main/classic-pokedex.png" alt="Astro Classic Pokédex" style="width: 100%; max-width: 300px; height: auto;">
-      </a>
-      <p>Astro Classic Pokédex</p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/oleojake/weather-app">
-        <img src="https://raw.githubusercontent.com/oleojake/oleojake/main/weather-whiz.png" alt="React / MUI Weather App" style="width: 100%; max-width: 300px; height: auto;">
-      </a>
-      <p>React / MUI Weather App</p>
-    </td>
-    <td>
-      <a href="https://github.com/oleojake/basic-scenes-architecture-angular">
-        <img src="https://raw.githubusercontent.com/oleojake/oleojake/main/angular-architecture.png" alt="Angular Architecture" style="width: 100%; max-width: 300px; height: auto;">
-      </a>
-      <p>Angular Architecture Boilerplate</p>
-    </td>
-    <td>
-    <a href="https://github.com/oleojake/movie-searcher-angular">
-        <img src="https://raw.githubusercontent.com/oleojake/oleojake/main/angular-movie-browser.png" alt="Angular Movie Browser" style="width: 100%; max-width: 300px; height: auto;">
-      </a>
-      <p>Angular Movie Browser</p>
-    </td>
-  </tr>
-    <tr>
-    <td>
-      <a href="https://github.com/oleojake/pipboy.css">
-        <img src="pipboy-cover.jpg" alt="Pipboy CSS stylesheet" style="width: 100%; max-width: 300px; height: auto;">
-      </a>
-      <p>Pipboy CSS stylesheet</p>
-    </td>
-    <td>
-    </td>
-    <td>
-    </td>
-  </tr>
+## 🚀 Tech Stack
+
+![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,astro,tailwind,sass,symfony,mui,webpack,git,github,figma&perline=8)
+
+---
+
+## ⭐ Featured Projects
+
+<table>
+<tr>
+
+<td align="center" width="33%">
+<a href="https://github.com/Lemoncode/quickmock">
+<img src="https://raw.githubusercontent.com/oleojake/oleojake/main/quickmock.png" alt="QuickMock">
+</a>
+
+### <a href="https://github.com/Lemoncode/quickmock">QuickMock</a>
+
+Open-source wireframing tool built with React and Konva.js.
+
+</td>
+
+<td align="center" width="33%">
+<a href="https://github.com/oleojake/basic-pod-architecture-react-boiler-template">
+<img src="https://raw.githubusercontent.com/oleojake/oleojake/main/react-pods-architecture.png" alt="React Pods Architecture">
+</a>
+
+### <a href="https://github.com/oleojake/basic-pod-architecture-react-boiler-template">React Pods Architecture</a>
+
+Feature-based React architecture template.
+
+</td>
+
+<td align="center" width="33%">
+<a href="https://github.com/Lemoncode/mongo-modeler">
+<img src="https://raw.githubusercontent.com/oleojake/oleojake/main/mongo-modeler.png" alt="Mongo Modeler">
+</a>
+
+### <a href="https://github.com/Lemoncode/mongo-modeler">Mongo Modeler</a>
+
+Open-source contribution for MongoDB data modeling.
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="center">
+<a href="https://github.com/oleojake/tpv-react">
+<img src="https://raw.githubusercontent.com/oleojake/oleojake/main/react-pos.png" alt="React POS">
+</a>
+
+### <a href="https://github.com/oleojake/tpv-react">React POS</a>
+
+Modern Point of Sale application built with React.
+
+</td>
+
+<td align="center">
+<a href="https://github.com/oleojake/github-member-id">
+<img src="https://raw.githubusercontent.com/oleojake/oleojake/main/findmygithubid.png" alt="FindMyGitHubId">
+</a>
+
+### <a href="https://github.com/oleojake/github-member-id">FindMyGitHubId</a>
+
+Discover your GitHub numeric ID and profile statistics.
+
+</td>
+
+<td align="center">
+<a href="https://github.com/oleojake/pipboy.css">
+<img src="https://raw.githubusercontent.com/oleojake/oleojake/main/pipboy-cover.jpg" alt="PipBoy CSS">
+</a>
+
+### <a href="https://github.com/oleojake/pipboy.css">PipBoy CSS</a>
+
+Fallout-inspired CSS recreation of the iconic Pip-Boy interface.
+
+</td>
+
+</tr>
 </table>
-
-
-
